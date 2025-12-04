@@ -1,0 +1,22 @@
+:root {
+  --base: #121212;
+  --text: #cecece;
+}
+
+html {
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-family: system-ui;
+  display: flex;
+}
+
+body {
+  color: var(--text);
+  background-color: var(--base);
+
+  & p {
+    color: #9b79c8;
+  }
+}
+/*# sourceMappingURL=petemcbride.ca.5525e4b8.css.map */
